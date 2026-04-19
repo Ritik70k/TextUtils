@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Text Utils</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand">TextUtils.in</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="{% url 'index' %}">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'contact' %}">Contact Us</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+
+
+        <div class="bg-success text-white p-5 mt-4 rounded mx-auto" style="max-width: 80vw;">
+
+            <h1 class="text-center  mb-4">About TextUtils</h1>
+            <h4>Introduction</h4>
+            <p>TextUtils.in is a simple yet powerful website designed to make working with text easier and faster. It
+                offers
+                a collection of handy tools that let users transform their text in just a few clicks.</p>
+
+
+            <h4>Key Features</h4>
+            <p style="white-space: pre-line;">
+                1. Convert Lowercase to Uppercase: Instantly change text to uppercase for emphasis or formatting.
+
+                2. Remove Punctuation: Clean up your writing by removing unwanted punctuation marks.
+
+                3. Remove New Lines: Strip out extra line breaks to make text more compact.
+
+                4. Remove Spaces: Eliminate unnecessary spaces for neat and consistent formatting.
+
+                5. Character Counter: Track the length of your text to meet word limits or formatting requirements.
+            </p>
+            <h4>Why It Matters</h4>
+            <p style="white-space: pre-line;">-> By combining these everyday text-processing tasks into a single platform, TextUtils.in saves time and
+                effort.
+                It is especially helpful for:
+
+                1. Writers polishing their drafts
+
+                2. Students preparing assignments
+
+                3. Professionals formatting documents
+
+                4. Coders cleaning up strings
+            </p>
+
+            <h4>Conclusion</h4>
+            <p>TextUtils.in turns repetitive text-cleaning chores into quick, one-step actions. It ensures your writing
+                is
+                neat, consistent, and ready to use, making it a practical tool for anyone who works with text regularly.
+            </p>
+        </div>
+    </div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
